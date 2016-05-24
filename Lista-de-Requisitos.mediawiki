@@ -180,14 +180,62 @@
 |}
 
 == Escritorio ==
+{| border="1" cellspacing="0"
+| | 
+| | <center>'''Beta'''</center>
+| | <center>'''RC'''</center>
+| | <center>'''Definitiva'''</center>
 
-¿Aparece correctamente el fondo de pantalla?
-¿Se identifica un portátil, mostrando los iconos de gestión de energía?
-¿Hay una manera clara de apagar el ordenador?
-¿Hay iconos para las tareas más importantes ?
-¿El menú muestra la descripción y el nombre de cada programa ?
-¿Hay elementos superfluos en el menú?
-¿Hay alguna aplicación en el menú que no llegue a arrancar correctamente o produzca mensajes de error?
+|-
+| | ¿Aparece correctamente el fondo de pantalla?
+| | 
+| | 
+| | 
+
+|-
+| | ¿Se identifica un portátil, mostrando los iconos de gestión de energía?
+| | 
+| | 
+| | 
+
+|-
+| | ¿Hay una manera clara de apagar el ordenador?
+| | 
+| | 
+| | 
+
+|-
+| | ¿Hay iconos para las tareas más importantes ?
+| | 
+| | 
+| | 
+
+|-
+| | ¿El menú muestra la descripción y el nombre de cada programa ?
+| | 
+| | 
+| | 
+
+|-
+| | ¿Hay elementos superfluos en el menú?
+| | 
+| | 
+| | 
+
+|-
+| | ¿Hay alguna aplicación en el menú que no llegue a arrancar correctamente o produzca mensajes de error?
+| | 
+| | 
+| | 
+
+|}
+
+
+
+
+
+
+
 
 == Aspecto ==
 
