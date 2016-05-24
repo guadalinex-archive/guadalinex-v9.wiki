@@ -1,0 +1,284 @@
+= Lista de requisitos mínimos para Guadalinex V9 =
+
+
+== Arranque en modo Live ==
+
+{| border="1" cellspacing="0"
+| | 
+| | <center>'''Beta'''</center>
+| | <center>'''RC'''</center>
+| | <center>'''Definitiva'''</center>
+
+|-
+| colspan="4"  | ¿ Los medios de instalación previstos (CD/DVD/USB) arrancan&nbsp; ? 
+
+|-
+| | CD
+| | 
+| | 
+| | 
+
+|-
+| | DVD
+| | 
+| | 
+| | 
+
+|-
+| | USB
+| | 
+| | 
+| | 
+
+|-
+| | ¿ Aparece algún mensaje de error durante la pantalla de inicio gráfica (splash)? 
+| | 
+| | 
+| | 
+
+|-
+| | ¿ Llega a verse correctamente el escritorio&nbsp; ?
+| | 
+| | 
+| | 
+
+|-
+| | ¿ La resolución y tasa de refresco de pantalla son correctas&nbsp; ?
+| | 
+| | 
+| | 
+
+|-
+| | ¿ El sistema se muestra en castellano&nbsp; ?
+| | 
+| | 
+| | 
+
+|-
+| | ¿ Se autoconfigura la red cuando hay un servidor DHCP disponible&nbsp; ?
+| | 
+| | 
+| | 
+
+|-
+| | ¿ Hay servicios o aplicaciones en segundo plano innecesarios&nbsp; ? 
+| | 
+| | 
+| | 
+
+|}
+== Instalación ==
+
+{| border="1" cellspacing="0"
+| | 
+| | <center>'''Beta'''</center>
+| | <center>'''RC'''</center>
+| | <center>'''Definitiva'''</center>
+
+|-
+| colspan="4"  | ¿Se ha podido completar el proceso de instalación? (hasta la expulsión del CD/DVD/USB y primer rearranque del equipo) 
+
+|-
+| | CD
+| | 
+| | 
+| | 
+
+|-
+| | DVD
+| | 
+| | 
+| | 
+
+|-
+| | USB
+| | 
+| | 
+| | 
+
+|-
+| | ¿El menú de arranque detecta y permite iniciar los demás sistemas operativos que hubiera en el PC? 
+| | 
+| | 
+| | 
+
+|-
+| | ¿Se han conservado los datos de las demás particiones?
+| | 
+| | 
+| | 
+
+|-
+| | ¿Se pueden reformatear particiones en... VFAT/FAT32?
+| | 
+| | 
+| | 
+
+|-
+| | NTFS? 
+| | 
+| | 
+| | 
+
+|-
+| | EXT2, EXT3 y EXT4? 
+| | 
+| | 
+| | 
+
+|-
+| | ¿Hay rastros de archivos temporales innecesarios en la versión instalada?
+| | 
+| | 
+| | 
+
+|-
+| | ¿Se puede iniciar sesión y acceder al directorio personal del usuario?
+| | 
+| | 
+| | 
+
+|-
+| | ¿Tiene el usuario que ha hecho la instalación permisos de administración? 
+| | 
+| | 
+| | 
+
+|-
+| | ¿Hay otros usuarios superfluos? 
+| | 
+| | 
+| | 
+
+|-
+| colspan="4"  | En el caso de haber conservado la partición /home de una versión previa: 
+
+|-
+| | ¿ Se han conservado los directorios de usuario y su contenido? 
+| | 
+| | 
+| | 
+
+|-
+| | ¿ Conserva su configuración de escritorio? 
+| | 
+| | 
+| | 
+
+|-
+| | ¿ Se observa un comportamiento anómalo de alguna de las aplicaciones que utilizaba en la versión previa? 
+| | 
+| | 
+| | 
+
+|-
+| | ¿El uso de CPU y RAM es razonable? 
+| | 
+| | 
+| | 
+
+|}
+
+== Escritorio ==
+
+¿Aparece correctamente el fondo de pantalla?
+¿Se identifica un portátil, mostrando los iconos de gestión de energía?
+¿Hay una manera clara de apagar el ordenador?
+¿Hay iconos para las tareas más importantes ?
+¿El menú muestra la descripción y el nombre de cada programa ?
+¿Hay elementos superfluos en el menú?
+¿Hay alguna aplicación en el menú que no llegue a arrancar correctamente o produzca mensajes de error?
+
+== Aspecto ==
+
+¿Está personalizada la pantalla de arranque en modo live?
+¿Está personalizada la pantalla de arranque una vez instalada?
+¿Está personalizada la pantalla de login?
+¿Está personalizada la página de inicio del navegador ?
+¿Están personalizados los favoritos del navegador ?
+¿Se encuentran configurados los tipos de letra por defecto adecuados ?
+¿El tema de escritorio permite distinguir los elementos activos o en primer plano?
+¿Es correcto el contraste incluso al resaltar iconos y menús con el cursor?
+
+== Aplicaciones ==
+
+¿Están todas las aplicaciones listas para su uso?
+¿Hay utilidades para todas las tareas básicas de administración?
+¿Están las aplicaciones traducidas?
+¿Permiten usar caracteres españoles y el euro?
+¿Es posible conectarse a Internet...
+Con modem ADSL?
+Con router?
+Con WIFI?
+Con modem 3G?
+¿Están asignados correctamente los tipos MIME en nautilus y en el navegador de Internet?
+¿Se pueden reproducir todos los formatos de audio y video ?
+Audio:
+CD de música
+MP3
+OGG
+Flac
+MPC
+AAF
+WMA
+Video:
+DVD (protegido)
+VideoCD (VCD, SVCD, CVCD, KVCD)
+DivX, Xvid
+MKV
+AVI
+OGG
+WMV
+MPG, MPEG4
+¿Hay visores/editores para los archivos más usuales, entre ellos ?
+Texto: TXT, PDF, DOC, RTF, ODT, PS
+Hoja de Cálculo: ODS, XLS
+Presentaciones: ODP, PPT
+Gráficos: JPG, PNG, GIF, SVG, BMP
+Comprimidos: GZ, ZIP, RAR
+Paquetería: DEB
+¿La página de inicio del navegador está personalizada?
+¿La página de inicio del navegador dirige a URLs válidas?
+
+== Funcionalidades ==
+
+¿Se puede apagar el ordenador?
+¿Se puede suspender, hibernar y recuperar?
+¿Se muestran correctamente los mensajes durante el arranque?
+¿Se pueden añadir usuarios?
+¿ Son correctos los repositorios de paquetes ?
+¿ La lista de paquetes disponibles está actualizada ?
+¿Se puede acceder a discos compartidos en red?
+¿Se puede acceder a impresoras compartidas?
+¿Se pueden compartir discos?
+¿Se pueden compartir impresoras?
+¿Se puede acceder a una disquetera?
+¿Se puede acceder a un CD/DVD?
+¿Se puede acceder a una memoria USB?
+¿Se puede acceder a otras particiones?
+¿Funciona bien un ratón (incluida rueda)?
+¿Se puede configurar una impresora e imprimir?
+¿Se puede ver la TDT?
+¿Se pueden ver videos en Flash? (instalando software adicional)
+¿Funciona la aceleración gráfica?
+¿Se puede usar el sistema sin aceleración gráfica?
+¿Se puede acceder a las fotos al conectar una cámara digital?
+¿Se puede acceder a ficheros al conectar un reproductor de música?
+¿Se puede utilizar el DNIe?
+¿Funciona la firma electrónica con certificados CERES?
+¿Se pueden grabar DVD/*VCD a partir de ficheros de video?
+¿Se puede copiar un CD de datos?
+¿Se puede grabar sonido con el micrófono ?
+¿Se puede usar una webcam?
+¿Se pueden transferir ficheros por Bluetooth?
+¿Se puede usar un teléfono móvil como módem vía Bluetooth?
+¿Responde el navegador a URLs tipo apt:// ? ¿ y e2dk:// ?
+
+== Accesibilidad ==
+
+¿Está incluido un sintetizador de voz en español?
+¿Está incluido un magnificador o lupa ?
+¿Está incluido un teclado en pantalla?
+¿Existen los perfiles de accesibilidad necesarios?
+¿Se pueden activar los perfiles de accesibilidad antes de iniciar (en Live)?
+¿El perfil seleccionado funciona tras la instalación?
