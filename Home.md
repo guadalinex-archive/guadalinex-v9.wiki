@@ -4,10 +4,11 @@ Guadalinex V9
 El desarrollo de Guadalinex parte de una lista de funcionalidades que tenemos que conseguir que cumpla el sistema final. Estas funcionalidades están expresadas en un lenguaje claro para que cualquiera pueda colaborar en las pruebas:
 
 
-[Lista de requisitos] (http://forja.guadalinex.org/mediawiki/index.php/guadalinexv9:Lista_de_requisitos)
+[Lista de requisitos](https://github.com/guadalinex-archive/guadalinex-v9/wiki/Lista de Requisitos)
 
 
-[Lista de requisitos para la versión Lite](http://forja.guadalinex.org/mediawiki/index.php/guadalinexv9:Lista_de_requisitos_versi%C3%B3n_lite)
+[Lista de requisitos para la versión Lite](https://github.com/guadalinex-archive/guadalinex-v9/wiki/Lista de Requisitos Versión Lite)
+
 
 
 <br>
