@@ -23,17 +23,17 @@ Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de
 
 <!-- -->
 
--   Los **<a href="./#iconos_o_lanzadores" class="wikilink1" title="desktops:cinnamon ↵">iconos o lanzadores</a>** de aplicaciones.
+-   Los **<a href="#iconos_o_lanzadores" class="wikilink1" title="desktops:cinnamon ↵">iconos o lanzadores</a>** de aplicaciones.
 
 <!-- -->
 
 -   El **panel inferior**, que a su vez se subdivide en:
 
-    -   **Izquierda**: el **<a href="./#menu" class="wikilink1" title="desktops:cinnamon ↵">menú de aplicaciones</a>**, botón de mostrar/ocultar escritorio y algunos lanzadores de aplicaciones (Mozilla Firefox, Thunderbird, gestor de archivos).
+    -   **Izquierda**: el **<a href="#menu" class="wikilink1" title="desktops:cinnamon ↵">menú de aplicaciones</a>**, botón de mostrar/ocultar escritorio y algunos lanzadores de aplicaciones (Mozilla Firefox, Thunderbird, gestor de archivos).
 
     -   **Centro**: la **barra de tareas**, donde se acumulan las aplicaciones abiertas.
 
-    -   **Derecha**: algunos **<a href="./#applets" class="wikilink1" title="desktops:cinnamon ↵">iconos de aplicaciones</a>** (notificaciones, idioma, red, volumen, batería y el reloj).
+    -   **Derecha**: algunos **<a href="#applets" class="wikilink1" title="desktops:cinnamon ↵">iconos de aplicaciones</a>** (notificaciones, idioma, red, volumen, batería y el reloj).
 
 |                                                                                                                                                                                                                                                                                                                       |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

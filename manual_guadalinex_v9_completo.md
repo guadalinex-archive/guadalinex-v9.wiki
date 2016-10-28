@@ -11,7 +11,7 @@ Esta es la **documentación de Guadalinex v9**. Aquí podrá aprender **qué es*
 Requisitos
 ----------
 
-Existen **dos versiones de Guadalinex** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá <a href="./#instalacion_de_aplicaciones" class="wikilink1" title="manual_guadalinex_v9_completo ↵">instalar o desinstalar las aplicaciones</a> que desee.
+Existen **dos versiones de Guadalinex** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá <a href="#instalacion_de_aplicaciones" class="wikilink1" title="manual_guadalinex_v9_completo ↵">instalar o desinstalar las aplicaciones</a> que desee.
 
 Versión Lite
 Versión Integral
@@ -68,7 +68,7 @@ En caso de que la suma de verificación no coincida, deberá volver a bajar el f
 Grabación en un DVD o memoria USB
 =================================
 
-**Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un <a href="./#opcion_1grabacion_en_un_dvd" class="wikilink1" title="manual_guadalinex_v9_completo ↵">DVD</a> o <a href="./#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="manual_guadalinex_v9_completo ↵">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
+**Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un <a href="#opcion_1grabacion_en_un_dvd" class="wikilink1" title="manual_guadalinex_v9_completo ↵">DVD</a> o <a href="#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="manual_guadalinex_v9_completo ↵">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
 
 Opción 1: Grabación en un DVD
 -----------------------------
@@ -132,7 +132,7 @@ Una vez haya creado la memoria USB, insértela en su ordenador, reinicie y esper
 
 **¿Cómo saber si el ordenador es capaz de arrancar por USB?**
 
-Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «<a href="./#opcion_1grabacion_en_un_dvd" class="wikilink1" title="manual_guadalinex_v9_completo ↵">¿Cómo arrancar desde DVD?</a>»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
+Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «<a href="#opcion_1grabacion_en_un_dvd" class="wikilink1" title="manual_guadalinex_v9_completo ↵">¿Cómo arrancar desde DVD?</a>»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
 
 **¿Cómo arrancar por USB?**
 
@@ -260,15 +260,15 @@ Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de
 
 -   El **escritorio** en sí mismo que ocupa la mayor parte de la pantalla.
 
--   Los **<a href="./#iconos_o_lanzadores" class="wikilink1" title="manual_guadalinex_v9_completo ↵">iconos o lanzadores</a>** de aplicaciones.
+-   Los **<a href="#iconos_o_lanzadores" class="wikilink1" title="manual_guadalinex_v9_completo ↵">iconos o lanzadores</a>** de aplicaciones.
 
 -   El **panel inferior**, que a su vez se subdivide en:
 
-    -   **Izquierda**: el **<a href="./#menu" class="wikilink1" title="manual_guadalinex_v9_completo ↵">menú de aplicaciones</a>**, algunos lanzadores de aplicaciones (gestor de archivos, Mozilla Firefox, envío de errores, control de ventanas) y el navegador para 4 escritorios.
+    -   **Izquierda**: el **<a href="#menu" class="wikilink1" title="manual_guadalinex_v9_completo ↵">menú de aplicaciones</a>**, algunos lanzadores de aplicaciones (gestor de archivos, Mozilla Firefox, envío de errores, control de ventanas) y el navegador para 4 escritorios.
 
     -   **Centro**: la **barra de tareas**, donde se acumulan las aplicaciones abiertas.
 
-    -   **Derecha**: algunos **<a href="./#applets" class="wikilink1" title="manual_guadalinex_v9_completo ↵">iconos de aplicaciones</a>** (monitor del sistema, red), el reloj, bloqueo de pantalla y el botón de <a href="./#apagado" class="wikilink1" title="manual_guadalinex_v9_completo ↵">salir</a>.
+    -   **Derecha**: algunos **<a href="#applets" class="wikilink1" title="manual_guadalinex_v9_completo ↵">iconos de aplicaciones</a>** (monitor del sistema, red), el reloj, bloqueo de pantalla y el botón de <a href="#apagado" class="wikilink1" title="manual_guadalinex_v9_completo ↵">salir</a>.
 
 |                                                                                                                                                                                                                                                                                                           |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -473,17 +473,17 @@ Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de
 
 <!-- -->
 
--   Los **<a href="./#iconos_o_lanzadores" class="wikilink1" title="manual_guadalinex_v9_completo ↵">iconos o lanzadores</a>** de aplicaciones.
+-   Los **<a href="#iconos_o_lanzadores" class="wikilink1" title="manual_guadalinex_v9_completo ↵">iconos o lanzadores</a>** de aplicaciones.
 
 <!-- -->
 
 -   El **panel inferior**, que a su vez se subdivide en:
 
-    -   **Izquierda**: el **<a href="./#menu" class="wikilink1" title="manual_guadalinex_v9_completo ↵">menú de aplicaciones</a>**, botón de mostrar/ocultar escritorio y algunos lanzadores de aplicaciones (Mozilla Firefox, Thunderbird, gestor de archivos).
+    -   **Izquierda**: el **<a href="#menu" class="wikilink1" title="manual_guadalinex_v9_completo ↵">menú de aplicaciones</a>**, botón de mostrar/ocultar escritorio y algunos lanzadores de aplicaciones (Mozilla Firefox, Thunderbird, gestor de archivos).
 
     -   **Centro**: la **barra de tareas**, donde se acumulan las aplicaciones abiertas.
 
-    -   **Derecha**: algunos **<a href="./#applets" class="wikilink1" title="manual_guadalinex_v9_completo ↵">iconos de aplicaciones</a>** (notificaciones, idioma, red, volumen, batería y el reloj).
+    -   **Derecha**: algunos **<a href="#applets" class="wikilink1" title="manual_guadalinex_v9_completo ↵">iconos de aplicaciones</a>** (notificaciones, idioma, red, volumen, batería y el reloj).
 
 |                                                                                                                                                                                                                                                                                                                       |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

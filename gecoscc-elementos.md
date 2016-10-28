@@ -3,19 +3,19 @@ Elementos
 
 Los **elementos** disponibles en GECOS Centro de Control se clasifican en los siguientes tipos:
 
--   **<a href="./#puestos_de_trabajo" class="wikilink1" title="gecoscc:elementos ↵">Puestos de trabajo</a>**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
+-   **<a href="#puestos_de_trabajo" class="wikilink1" title="gecoscc:elementos ↵">Puestos de trabajo</a>**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
 
--   **<a href="./#usuarios" class="wikilink1" title="gecoscc:elementos ↵">Usuarios</a>**: las personas que pueden identificarse y trabajar en los puestos de trabajo.
+-   **<a href="#usuarios" class="wikilink1" title="gecoscc:elementos ↵">Usuarios</a>**: las personas que pueden identificarse y trabajar en los puestos de trabajo.
 
--   **<a href="./#unidades_organizativas" class="wikilink1" title="gecoscc:elementos ↵">Unidades organizativas</a>**: estructura que contiene a los demás elementos.
+-   **<a href="#unidades_organizativas" class="wikilink1" title="gecoscc:elementos ↵">Unidades organizativas</a>**: estructura que contiene a los demás elementos.
 
--   **<a href="./#grupos" class="wikilink1" title="gecoscc:elementos ↵">Grupos</a>**: estructura para organizar elementos que compartan alguna característica.
+-   **<a href="#grupos" class="wikilink1" title="gecoscc:elementos ↵">Grupos</a>**: estructura para organizar elementos que compartan alguna característica.
 
--   **<a href="./#impresoras" class="wikilink1" title="gecoscc:elementos ↵">Impresoras</a>**: dispositivos de impresión.
+-   **<a href="#impresoras" class="wikilink1" title="gecoscc:elementos ↵">Impresoras</a>**: dispositivos de impresión.
 
--   **<a href="./#almacenamientos_remotos" class="wikilink1" title="gecoscc:elementos ↵">Almacenamientos remotos</a>**: sistemas de almacenamiento en red.
+-   **<a href="#almacenamientos_remotos" class="wikilink1" title="gecoscc:elementos ↵">Almacenamientos remotos</a>**: sistemas de almacenamiento en red.
 
--   **<a href="./#repositorios_de_software" class="wikilink1" title="gecoscc:elementos ↵">Repositorios de software</a>**: catálogos de aplicaciones para su uso por los puestos de trabajo.
+-   **<a href="#repositorios_de_software" class="wikilink1" title="gecoscc:elementos ↵">Repositorios de software</a>**: catálogos de aplicaciones para su uso por los puestos de trabajo.
 
 Crear la primera unidad organizativa
 ------------------------------------

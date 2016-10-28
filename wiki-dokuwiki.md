@@ -80,12 +80,12 @@ All documentation and additional information besides the <a href="./wiki-syntax"
 Copyright
 ---------
 
-2004-2013 © Andreas Gohr <a href="mailto:andi@splitbrain.org" class="mail">andi@splitbrain.org</a><sup><a href="./#fn__1" id="fnt__1" class="fn_top">1)</a></sup> and the DokuWiki Community
+2004-2013 © Andreas Gohr <a href="mailto:andi@splitbrain.org" class="mail">andi@splitbrain.org</a><sup><a href="#fn__1" id="fnt__1" class="fn_top">1)</a></sup> and the DokuWiki Community
 
 The DokuWiki engine is licensed under <a href="http://www.gnu.org/licenses/gpl.html" class="urlextern" title="http://www.gnu.org/licenses/gpl.html">GNU General Public License</a> Version 2. If you use DokuWiki in your company, consider <a href="http://www.dokuwiki.org/donate" class="interwiki iw_doku" title="http://www.dokuwiki.org/donate">donating</a> a few bucks <img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/" alt=";-)" class="icon" />.
 
 Not sure what this means? See the <a href="http://www.dokuwiki.org/faq%3Alicense" class="interwiki iw_doku" title="http://www.dokuwiki.org/faq%3Alicense">FAQ on the Licenses</a>.
 
-<sup><a href="./#fnt__1" id="fn__1" class="fn_bot">1)</a></sup> Please do not contact me for help and support – use the <a href="http://www.dokuwiki.org/mailinglist" class="interwiki iw_doku" title="http://www.dokuwiki.org/mailinglist">mailinglist</a> or <a href="http://forum.dokuwiki.org" class="urlextern" title="http://forum.dokuwiki.org">forum</a> instead
+<sup><a href="#fnt__1" id="fn__1" class="fn_bot">1)</a></sup> Please do not contact me for help and support – use the <a href="http://www.dokuwiki.org/mailinglist" class="interwiki iw_doku" title="http://www.dokuwiki.org/mailinglist">mailinglist</a> or <a href="http://forum.dokuwiki.org" class="urlextern" title="http://forum.dokuwiki.org">forum</a> instead
 
 

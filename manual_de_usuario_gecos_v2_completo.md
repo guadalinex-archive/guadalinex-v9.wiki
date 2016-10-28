@@ -25,17 +25,17 @@ Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de
 
 <!-- -->
 
--   Los **<a href="./#iconos_o_lanzadores" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">iconos o lanzadores</a>** de aplicaciones.
+-   Los **<a href="#iconos_o_lanzadores" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">iconos o lanzadores</a>** de aplicaciones.
 
 <!-- -->
 
 -   El **panel inferior**, que a su vez se subdivide en:
 
-    -   **Izquierda**: el **<a href="./#menu" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">menú de aplicaciones</a>**, botón de mostrar/ocultar escritorio y algunos lanzadores de aplicaciones (Mozilla Firefox, terminal, gestor de archivos).
+    -   **Izquierda**: el **<a href="#menu" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">menú de aplicaciones</a>**, botón de mostrar/ocultar escritorio y algunos lanzadores de aplicaciones (Mozilla Firefox, terminal, gestor de archivos).
 
     -   **Centro**: la **barra de tareas**, donde se acumulan las aplicaciones abiertas.
 
-    -   **Derecha**: algunos **<a href="./#applets" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">iconos de aplicaciones</a>** (notificaciones, idioma, red, volumen, batería y el reloj).
+    -   **Derecha**: algunos **<a href="#applets" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">iconos de aplicaciones</a>** (notificaciones, idioma, red, volumen, batería y el reloj).
 
 |                                                                                                                                                                                                                                                                                                                                         |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -438,15 +438,15 @@ Cuando arranque el ordenador y el sistema se inicie, le preguntará su nombre de
 
 -   El **escritorio** en sí mismo que ocupa la mayor parte de la pantalla.
 
--   Los **<a href="./#iconos_o_lanzadores" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">iconos o lanzadores</a>** de aplicaciones.
+-   Los **<a href="#iconos_o_lanzadores" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">iconos o lanzadores</a>** de aplicaciones.
 
 -   El **panel inferior**, que a su vez se subdivide en:
 
-    -   **Izquierda**: el **<a href="./#menu" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">menú de aplicaciones</a>**, algunos lanzadores de aplicaciones (gestor de archivos, Mozilla Firefox, envío de errores, control de ventanas) y el navegador para 4 escritorios.
+    -   **Izquierda**: el **<a href="#menu" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">menú de aplicaciones</a>**, algunos lanzadores de aplicaciones (gestor de archivos, Mozilla Firefox, envío de errores, control de ventanas) y el navegador para 4 escritorios.
 
     -   **Centro**: la **barra de tareas**, donde se acumulan las aplicaciones abiertas.
 
-    -   **Derecha**: algunos **<a href="./#applets" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">iconos de aplicaciones</a>** (monitor del sistema, red), el reloj, bloqueo de pantalla y el botón de <a href="./#apagado" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">salir</a>.
+    -   **Derecha**: algunos **<a href="#applets" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">iconos de aplicaciones</a>** (monitor del sistema, red), el reloj, bloqueo de pantalla y el botón de <a href="#apagado" class="wikilink1" title="manual_de_usuario_gecos_v2_completo ↵">salir</a>.
 
 |                                                                                                                                                                                                                                                                                                                             |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

@@ -118,7 +118,7 @@ LANG.nosmblinks = '';
 
 ### Image Links
 
-You can also use an image to link to another internal or external page by combining the syntax for links and <a href="./#images_and_other_files" class="wikilink1" title="wiki:syntax ↵">images</a> (see below) like this:
+You can also use an image to link to another internal or external page by combining the syntax for links and <a href="#images_and_other_files" class="wikilink1" title="wiki:syntax ↵">images</a> (see below) like this:
 
 ``` code
 [[http://www.php.net|{{wiki:dokuwiki-128.png}}]]
@@ -128,12 +128,12 @@ You can also use an image to link to another internal or external page by combin
 
 Please note: The image formatting is the only formatting syntax accepted in link names.
 
-The whole <a href="./#images_and_other_files" class="wikilink1" title="wiki:syntax ↵">image</a> and <a href="./#links" class="wikilink1" title="wiki:syntax ↵">link</a> syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
+The whole <a href="#images_and_other_files" class="wikilink1" title="wiki:syntax ↵">image</a> and <a href="#links" class="wikilink1" title="wiki:syntax ↵">link</a> syntax is supported (including image resizing, internal and external images and URLs and interwiki links).
 
 Footnotes
 ---------
 
-You can add footnotes <sup><a href="./#fn__2" id="fnt__2" class="fn_top">2)</a></sup> by using double parentheses.
+You can add footnotes <sup><a href="#fn__2" id="fnt__2" class="fn_top">2)</a></sup> by using double parentheses.
 
 ``` code
 You can add footnotes ((This is a footnote)) by using double parentheses.
@@ -169,7 +169,7 @@ Real size: <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/med
 
 Resize to given width: <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/wiki/dokuwiki-128.png" class="media" title="wiki:dokuwiki-128.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/wiki/dokuwiki-128.png" class="media" width="50" /></a>
 
-Resize to given width and height<sup><a href="./#fn__3" id="fnt__3" class="fn_top">3)</a></sup>: <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/wiki/dokuwiki-128.png" class="media" title="wiki:dokuwiki-128.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/wiki/dokuwiki-128.png" class="media" width="200" height="50" /></a>
+Resize to given width and height<sup><a href="#fn__3" id="fnt__3" class="fn_top">3)</a></sup>: <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/wiki/dokuwiki-128.png" class="media" title="wiki:dokuwiki-128.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/wiki/dokuwiki-128.png" class="media" width="200" height="50" /></a>
 
 Resized external image: <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/http///de3.php.net/images/php.gif" class="media" title="http://de3.php.net/images/php.gif"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/http///de3.php.net/images/php.gif" class="media" width="200" height="50" /></a>
 
@@ -204,7 +204,7 @@ Of course, you can add a title (displayed as a tooltip by most browsers), too.
 
 If you specify a filename (external or internal) that is not an image (`gif, jpeg, png`), then it will be displayed as a link instead.
 
-For linking an image to another page see <a href="./#image_links" class="wikilink1" title="wiki:syntax ↵">Image Links</a> above.
+For linking an image to another page see <a href="#image_links" class="wikilink1" title="wiki:syntax ↵">Image Links</a> above.
 
 Lists
 -----
@@ -630,8 +630,8 @@ DokuWiki's syntax can be extended by <a href="http://www.dokuwiki.org/plugins" c
 -   <a href="http://dokuwiki.org/plugin:include" class="urlextern" title="http://dokuwiki.org/plugin:include">include plugin</a> *2013-11-25* por <a href="mailto:michael@content-space.de" class="mail">Michael Hamann, Gina Häussge, Christopher Smith, Michael Klier, Esther Brunner</a>
     Functions to include another page in a wiki page
 
-<sup><a href="./#fnt__2" id="fn__2" class="fn_bot">2)</a></sup> This is a footnote
+<sup><a href="#fnt__2" id="fn__2" class="fn_bot">2)</a></sup> This is a footnote
 
-<sup><a href="./#fnt__3" id="fn__3" class="fn_bot">3)</a></sup> when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing
+<sup><a href="#fnt__3" id="fn__3" class="fn_bot">3)</a></sup> when the aspect ratio of the given width and height doesn't match that of the image, it will be cropped to the new ratio before resizing
 
 
