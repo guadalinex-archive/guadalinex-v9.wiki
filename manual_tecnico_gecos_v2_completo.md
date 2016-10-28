@@ -11,7 +11,7 @@ Este es el **Manual técnico de GECOS v2**. Aquí podrá aprender **qué es** y 
 Requisitos
 ----------
 
-Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá <a href="#instalacion_de_aplicaciones" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">instalar o desinstalar las aplicaciones</a> que desee.
+Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá <a href="#instalación-de-aplicaciones" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">instalar o desinstalar las aplicaciones</a> que desee.
 
 Versión Lite
 Versión Integral
@@ -68,7 +68,7 @@ En caso de que la suma de verificación no coincida, deberá volver a bajar el f
 Grabación en un DVD o memoria USB
 =================================
 
-**Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un <a href="#opcion_1grabacion_en_un_dvd" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">DVD</a> o <a href="#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
+**Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un <a href="#opción-1-grabación-en-un-dvd" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">DVD</a> o <a href="#opción-2-grabación-en-una-memoria-usb" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
 
 Opción 1: Grabación en un DVD
 -----------------------------
@@ -132,7 +132,7 @@ Una vez haya creado la memoria USB, insértela en su ordenador, reinicie y esper
 
 **¿Cómo saber si el ordenador es capaz de arrancar por USB?**
 
-Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «<a href="#opcion_1grabacion_en_un_dvd" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">¿Cómo arrancar desde DVD?</a>»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
+Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «<a href="#opcion-1-grabación_en_un_dvd" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">¿Cómo arrancar desde DVD?</a>»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
 
 **¿Cómo arrancar por USB?**
 
@@ -247,21 +247,21 @@ Cuando haya instalado GECOS en el puesto de trabajo y reinicie, podrá configura
 
 El asistente se compone de las siguientes fases:
 
--   **<a href="#configurar_la_red" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Configurar la red</a>**: es necesario que el equipo esté conectado a la red.
+-   **<a href="#configurar-la-red" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Configurar la red</a>**: es necesario que el equipo esté conectado a la red.
 
--   **<a href="#autoconfiguracion" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Autoconfiguración</a>**: simplifique la configuración del puesto de trabajo automatizando el proceso.
+-   **<a href="#autoconfiguración" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Autoconfiguración</a>**: simplifique la configuración del puesto de trabajo automatizando el proceso.
 
--   **<a href="#sincronizar_la_fecha" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Sincronizar la fecha</a>**: los puestos de trabajo y el servidor GECOS deben estar sincronizados.
+-   **<a href="#sincronizar-la-fecha" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Sincronizar la fecha</a>**: los puestos de trabajo y el servidor GECOS deben estar sincronizados.
 
--   **<a href="#nombre_del_puesto_de_trabajo" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Nombre del puesto de trabajo</a>**: un nombre descriptivo para el puesto.
+-   **<a href="#nombre-del-puesto-de-trabajo" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Nombre del puesto de trabajo</a>**: un nombre descriptivo para el puesto.
 
--   **<a href="#seleccionar_metodo_de_identificacion" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Seleccionar método de identificación</a>**: puede ser con un servidor compatible con LDAP o Directorio Activo.
+-   **<a href="#seleccionar-metodo-de-identificación" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Seleccionar método de identificación</a>**: puede ser con un servidor compatible con LDAP o Directorio Activo.
 
--   **<a href="#enlazar_el_puesto_de_trabajo_a_gecos_centro_de_control" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Enlazar el puesto de trabajo a GECOS Centro de Control</a>**: vinculación al servidor para que el equipo pueda ser controlado de manera remota.
+-   **<a href="#enlazar-el-puesto-de-trabajo-a-gecos-centro-de-control" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Enlazar el puesto de trabajo a GECOS Centro de Control</a>**: vinculación al servidor para que el equipo pueda ser controlado de manera remota.
 
--   **<a href="#gestionar_usuarios_locales" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Gestionar usuarios locales</a>**: añada, modifique o elimine usuarios en el equipo.
+-   **<a href="#gestionar-usuarios-locales" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Gestionar usuarios locales</a>**: añada, modifique o elimine usuarios en el equipo.
 
--   **<a href="#instalar_software" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Instalar software</a>**: puede instalar software ahora o más tarde desde el servidor GECOS.
+-   **<a href="#instalar-software" class="wikilink1" title="manual_tecnico_gecos_v2_completo ↵">Instalar software</a>**: puede instalar software ahora o más tarde desde el servidor GECOS.
 
 Si en algún momento necesitara relanzar el asistente, este se encuentra en `/usr/bin/gecos-config-assistant`. También en la opción «GECOS Config Assistant» del menú «Administración».
 

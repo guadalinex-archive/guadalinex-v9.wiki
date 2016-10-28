@@ -11,7 +11,7 @@ Con este **manual técnico de GECOS** aprenderá a instalar y configurar los pue
 Requisitos
 ----------
 
-Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá <a href="#instalacion_de_aplicaciones" class="wikilink1" title="gecos-tec:indice ↵">instalar o desinstalar las aplicaciones</a> que desee.
+Existen **dos versiones de GECOS** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá <a href="#instalación-de-aplicaciones" class="wikilink1" title="gecos-tec:indice ↵">instalar o desinstalar las aplicaciones</a> que desee.
 
 Versión Lite
 Versión Integral
@@ -68,7 +68,7 @@ En caso de que la suma de verificación no coincida, deberá volver a bajar el f
 Grabación en un DVD o memoria USB
 ---------------------------------
 
-**Antes de <a href="#probar_gecos_sin_instalarlo" class="wikilink1" title="gecos-tec:indice ↵">probar</a> o <a href="#instalacion_de_gecos" class="wikilink1" title="gecos-tec:indice ↵">instalar GECOS</a>** en su equipo, necesita **grabar** en un <a href="./grabar_en_un_soporte#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte">DVD</a> o <a href="./grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. (<a href="./grabar_en_un_soporte" class="wikilink1" title="grabar_en_un_soporte">Seguir leyendo...</a>)
+**Antes de <a href="#probar-gecos-sin-instalarlo" class="wikilink1" title="gecos-tec:indice ↵">probar</a> o <a href="#instalación-de-gecos" class="wikilink1" title="gecos-tec:indice ↵">instalar GECOS</a>** en su equipo, necesita **grabar** en un <a href="./grabar_en_un_soporte#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte">DVD</a> o <a href="./grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. (<a href="./grabar_en_un_soporte" class="wikilink1" title="grabar_en_un_soporte">Seguir leyendo...</a>)
 
 Probar GECOS sin instalarlo
 ---------------------------

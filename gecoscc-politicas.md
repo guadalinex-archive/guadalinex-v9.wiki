@@ -3,15 +3,15 @@ Políticas
 
 Las **políticas** son instrucciones y parámetros que se aplican a un puesto de trabajo (u otros elementos o grupos de ellos) para hacer que se comporten de una manera determinada. GECOS Centro de Control incluye políticas de uso frecuente que pueden ampliarse cuando sea necesario y que permiten:
 
--   **<a href="#control_de_puestos" class="wikilink1" title="gecoscc:politicas ↵">Control de puestos</a>**: operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
+-   **<a href="#control-de-puestos" class="wikilink1" title="gecoscc:politicas ↵">Control de puestos</a>**: operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
 
--   **<a href="#control_de_usuarios" class="wikilink1" title="gecoscc:politicas ↵">Control de usuarios</a>**: fondos de escritorio, modificación de menú, lanzadores, panel, navegador web y más.
+-   **<a href="#control-de-usuarios" class="wikilink1" title="gecoscc:politicas ↵">Control de usuarios</a>**: fondos de escritorio, modificación de menú, lanzadores, panel, navegador web y más.
 
--   **<a href="#control_de_software" class="wikilink1" title="gecoscc:politicas ↵">Control de software</a>**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
+-   **<a href="#control-de-software" class="wikilink1" title="gecoscc:politicas ↵">Control de software</a>**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
 
--   **<a href="#control_de_redes" class="wikilink1" title="gecoscc:politicas ↵">Control de redes</a>**: configuración de conexiones.
+-   **<a href="#control-de-redes" class="wikilink1" title="gecoscc:politicas ↵">Control de redes</a>**: configuración de conexiones.
 
--   **<a href="#control_de_impresoras" class="wikilink1" title="gecoscc:politicas ↵">Control de impresoras</a>**: configuración de impresión.
+-   **<a href="#control-de-impresoras" class="wikilink1" title="gecoscc:politicas ↵">Control de impresoras</a>**: configuración de impresión.
 
 -   **<a href="#visibilidad" class="wikilink1" title="gecoscc:politicas ↵">Visibilidad</a>**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
 

@@ -9,7 +9,7 @@ What is Guadalinex?
 Requirements
 ------------
 
-There are **two Guadalinex versions** available: **Lite** for equipments with reduced performance and **Full** for powerful equipments. They differ in the used desktop environment (LXDE for Lite version and Cinnamon for Full) and the number of included applications by default. Anyway, you can <a href="#instalacion_de_aplicaciones" class="wikilink1" title="guadalinex:indice_en ↵">install or uninstall all the applications</a> that you wish.
+There are **two Guadalinex versions** available: **Lite** for equipments with reduced performance and **Full** for powerful equipments. They differ in the used desktop environment (LXDE for Lite version and Cinnamon for Full) and the number of included applications by default. Anyway, you can <a href="#installing -applications" class="wikilink1" title="guadalinex:indice_en">install or uninstall all the applications</a> that you wish.
 
 Lite version
 Full version
@@ -66,7 +66,7 @@ If the checksum is incorrect, you will need to download the `.iso` file again. P
 Burning Guadalinex in DVD or USB drive
 --------------------------------------
 
-**Before <a href="#probar_guadalinex_sin_instalarlo" class="wikilink1" title="guadalinex:indice_en ↵">testing</a> or <a href="#instalacion_de_guadalinex" class="wikilink1" title="guadalinex:indice_en ↵">installing Guadalinex</a>** in your computer, you need to **burn** the downloaded `.iso` file in a <a href="./grabar_en_un_soporte#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte">DVD</a> or a <a href="./grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte">USB drive</a>. Drag and drop is not enough, you have to burn it in a special way. (<a href="./grabar_en_un_soporte" class="wikilink1" title="grabar_en_un_soporte">Continue reading...</a>)
+**Before <a href="#testing-guadalinex-without-installation" class="wikilink1" title="guadalinex:indice_en ↵">testing</a> or <a href="#installing-guadalinex" class="wikilink1" title="guadalinex:indice_en ↵">installing Guadalinex</a>** in your computer, you need to **burn** the downloaded `.iso` file in a <a href="./grabar_en_un_soporte#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte">DVD</a> or a <a href="./grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte">USB drive</a>. Drag and drop is not enough, you have to burn it in a special way. (<a href="./grabar_en_un_soporte" class="wikilink1" title="grabar_en_un_soporte">Continue reading...</a>)
 
 Testing Guadalinex without installation
 ---------------------------------------
@@ -98,7 +98,7 @@ Applications and components
 
 -   **<a href="./desktops-cinnamon_aplicaciones" class="wikilink1" title="desktops:cinnamon_aplicaciones">Integral</a>**: it includes a **remarkable variety** of office applications, graphics, Internet and multimedia.
 
-If you have administrator privileges, you can <a href="#instalacion_de_aplicaciones" class="wikilink1" title="guadalinex:indice_en ↵">install more software</a> or remove what you don't need.
+If you have administrator privileges, you can <a href="#installing-applications" class="wikilink1" title="guadalinex:indice_en ↵">install more software</a> or remove what you don't need.
 
 Installing applications
 -----------------------

@@ -5,21 +5,21 @@ Cuando haya instalado GECOS en el puesto de trabajo y reinicie, podrá configura
 
 El asistente se compone de las siguientes fases:
 
--   **<a href="#configurar_la_red" class="wikilink1" title="gecos-tec:firstboot ↵">Configurar la red</a>**: es necesario que el equipo esté conectado a la red.
+-   **<a href="#configurar-la-red" class="wikilink1" title="gecos-tec:firstboot ↵">Configurar la red</a>**: es necesario que el equipo esté conectado a la red.
 
--   **<a href="#autoconfiguracion" class="wikilink1" title="gecos-tec:firstboot ↵">Autoconfiguración</a>**: simplifique la configuración del puesto de trabajo automatizando el proceso.
+-   **<a href="#autoconfiguración" class="wikilink1" title="gecos-tec:firstboot ↵">Autoconfiguración</a>**: simplifique la configuración del puesto de trabajo automatizando el proceso.
 
--   **<a href="#sincronizar_la_fecha" class="wikilink1" title="gecos-tec:firstboot ↵">Sincronizar la fecha</a>**: los puestos de trabajo y el servidor GECOS deben estar sincronizados.
+-   **<a href="#sincronizar-la-fecha" class="wikilink1" title="gecos-tec:firstboot ↵">Sincronizar la fecha</a>**: los puestos de trabajo y el servidor GECOS deben estar sincronizados.
 
--   **<a href="#nombre_del_puesto_de_trabajo" class="wikilink1" title="gecos-tec:firstboot ↵">Nombre del puesto de trabajo</a>**: un nombre descriptivo para el puesto.
+-   **<a href="#nombre-del-puesto-de-trabajo" class="wikilink1" title="gecos-tec:firstboot ↵">Nombre del puesto de trabajo</a>**: un nombre descriptivo para el puesto.
 
--   **<a href="#seleccionar_metodo_de_identificacion" class="wikilink1" title="gecos-tec:firstboot ↵">Seleccionar método de identificación</a>**: puede ser con un servidor compatible con LDAP o Directorio Activo.
+-   **<a href="#seleccionar-metodo-de-identificacion" class="wikilink1" title="gecos-tec:firstboot ↵">Seleccionar método de identificación</a>**: puede ser con un servidor compatible con LDAP o Directorio Activo.
 
--   **<a href="#enlazar_el_puesto_de_trabajo_a_gecos_centro_de_control" class="wikilink1" title="gecos-tec:firstboot ↵">Enlazar el puesto de trabajo a GECOS Centro de Control</a>**: vinculación al servidor para que el equipo pueda ser controlado de manera remota.
+-   **<a href="#enlazar-el-puesto-de-trabajo-a-gecos-centro-de-control" class="wikilink1" title="gecos-tec:firstboot ↵">Enlazar el puesto de trabajo a GECOS Centro de Control</a>**: vinculación al servidor para que el equipo pueda ser controlado de manera remota.
 
--   **<a href="#gestionar_usuarios_locales" class="wikilink1" title="gecos-tec:firstboot ↵">Gestionar usuarios locales</a>**: añada, modifique o elimine usuarios en el equipo.
+-   **<a href="#gestionar-usuarios-locales" class="wikilink1" title="gecos-tec:firstboot ↵">Gestionar usuarios locales</a>**: añada, modifique o elimine usuarios en el equipo.
 
--   **<a href="#instalar_software" class="wikilink1" title="gecos-tec:firstboot ↵">Instalar software</a>**: puede instalar software ahora o más tarde desde el servidor GECOS.
+-   **<a href="#instalar-software" class="wikilink1" title="gecos-tec:firstboot ↵">Instalar software</a>**: puede instalar software ahora o más tarde desde el servidor GECOS.
 
 Si en algún momento necesitara relanzar el asistente, este se encuentra en `/usr/bin/gecos-config-assistant`. También en la opción «GECOS Config Assistant» del menú «Administración».
 

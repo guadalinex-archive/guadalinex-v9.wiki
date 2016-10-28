@@ -334,19 +334,19 @@ Elementos
 
 Los **elementos** disponibles en GECOS Centro de Control se clasifican en los siguientes tipos:
 
--   **<a href="#puestos_de_trabajo" class="wikilink1" title="manual_de_gecoscc_completo ↵">Puestos de trabajo</a>**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
+-   **<a href="#puestos-de-trabajo" class="wikilink1" title="manual_de_gecoscc_completo ↵">Puestos de trabajo</a>**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
 
 -   **<a href="#usuarios" class="wikilink1" title="manual_de_gecoscc_completo ↵">Usuarios</a>**: las personas que pueden identificarse y trabajar en los puestos de trabajo.
 
--   **<a href="#unidades_organizativas" class="wikilink1" title="manual_de_gecoscc_completo ↵">Unidades organizativas</a>**: estructura que contiene a los demás elementos.
+-   **<a href="#unidades-organizativas" class="wikilink1" title="manual_de_gecoscc_completo ↵">Unidades organizativas</a>**: estructura que contiene a los demás elementos.
 
 -   **<a href="#grupos" class="wikilink1" title="manual_de_gecoscc_completo ↵">Grupos</a>**: estructura para organizar elementos que compartan alguna característica.
 
 -   **<a href="#impresoras" class="wikilink1" title="manual_de_gecoscc_completo ↵">Impresoras</a>**: dispositivos de impresión.
 
--   **<a href="#almacenamientos_remotos" class="wikilink1" title="manual_de_gecoscc_completo ↵">Almacenamientos remotos</a>**: sistemas de almacenamiento en red.
+-   **<a href="#almacenamientos-remotos" class="wikilink1" title="manual_de_gecoscc_completo ↵">Almacenamientos remotos</a>**: sistemas de almacenamiento en red.
 
--   **<a href="#repositorios_de_software" class="wikilink1" title="manual_de_gecoscc_completo ↵">Repositorios de software</a>**: catálogos de aplicaciones para su uso por los puestos de trabajo.
+-   **<a href="#repositorios-de-software" class="wikilink1" title="manual_de_gecoscc_completo ↵">Repositorios de software</a>**: catálogos de aplicaciones para su uso por los puestos de trabajo.
 
 Crear la primera unidad organizativa
 ------------------------------------
@@ -573,15 +573,15 @@ Políticas
 
 Las **políticas** son instrucciones y parámetros que se aplican a un puesto de trabajo (u otros elementos o grupos de ellos) para hacer que se comporten de una manera determinada. GECOS Centro de Control incluye políticas de uso frecuente que pueden ampliarse cuando sea necesario y que permiten:
 
--   **<a href="#control_de_puestos" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de puestos</a>**: operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
+-   **<a href="#control-de-puestos" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de puestos</a>**: operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
 
--   **<a href="#control_de_usuarios" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de usuarios</a>**: fondos de escritorio, modificación de menú, lanzadores, panel, navegador web y más.
+-   **<a href="#control-de-usuarios" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de usuarios</a>**: fondos de escritorio, modificación de menú, lanzadores, panel, navegador web y más.
 
--   **<a href="#control_de_software" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de software</a>**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
+-   **<a href="#control-de-software" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de software</a>**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
 
--   **<a href="#control_de_redes" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de redes</a>**: configuración de conexiones.
+-   **<a href="#control-de-redes" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de redes</a>**: configuración de conexiones.
 
--   **<a href="#control_de_impresoras" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de impresoras</a>**: configuración de impresión.
+-   **<a href="#control-de-impresoras" class="wikilink1" title="manual_de_gecoscc_completo ↵">Control de impresoras</a>**: configuración de impresión.
 
 -   **<a href="#visibilidad" class="wikilink1" title="manual_de_gecoscc_completo ↵">Visibilidad</a>**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
 

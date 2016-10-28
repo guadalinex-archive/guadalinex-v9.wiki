@@ -1,7 +1,7 @@
 Grabación en un DVD o memoria USB
 =================================
 
-**Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un <a href="#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte ↵">DVD</a> o <a href="#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte ↵">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
+**Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un <a href="#opción-1-grabación-en-un-dvd" class="wikilink1" title="grabar_en_un_soporte ↵">DVD</a> o <a href="#opción-2-grabación-en-una-memoria-usb" class="wikilink1" title="grabar_en_un_soporte ↵">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
 
 Opción 1: Grabación en un DVD
 -----------------------------
@@ -65,7 +65,7 @@ Una vez haya creado la memoria USB, insértela en su ordenador, reinicie y esper
 
 **¿Cómo saber si el ordenador es capaz de arrancar por USB?**
 
-Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «<a href="#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte ↵">¿Cómo arrancar desde DVD?</a>»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
+Para averiguar si su ordenador tiene la capacidad de arrancar desde USB, deberá entrar en la BIOS (explicado en la sección «<a href="#opción-1-grabación-en-un-dvd" class="wikilink1" title="grabar_en_un_soporte ↵">¿Cómo arrancar desde DVD?</a>»). Si en las opciones de arranque aparece USB, es que su ordenador puede hacerlo. Dele prioridad en la lista al puerto USB y deje la unidad de DVD y disco duro más abajo. Cuando haya acabado de instalar el sistema operativo, si lo desea debería volver a entrar en la BIOS para dejar la secuencia de arranque como estaba.
 
 **¿Cómo arrancar por USB?**
 

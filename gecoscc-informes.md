@@ -5,9 +5,9 @@ La pestaña «Informes» no está completamente desarrollada. Esta documentació
 
 GECOS Centro de Control genera distintos **informes** que le ayudarán a descubrir de un vistazo el estado de la red de su organización y el progreso en la aplicación de las políticas. Estos informes se dividen en:
 
--   **<a href="#tareas_fallidas" class="wikilink1" title="gecoscc:informes ↵">Tareas fallidas</a>**: enumeración y detalles de los fallos que hayan sucedido durante el intento de llevar a cabo las políticas.
+-   **<a href="#tareas-fallidas" class="wikilink1" title="gecoscc:informes ↵">Tareas fallidas</a>**: enumeración y detalles de los fallos que hayan sucedido durante el intento de llevar a cabo las políticas.
 
--   **<a href="#tareas_pendientes" class="wikilink1" title="gecoscc:informes ↵">Tareas pendientes</a>**: listado de aquellas acciones que están a la espera de poder ser realizadas.
+-   **<a href="#tareas-pendientes" class="wikilink1" title="gecoscc:informes ↵">Tareas pendientes</a>**: listado de aquellas acciones que están a la espera de poder ser realizadas.
 
 -   **<a href="#usuarios" class="wikilink1" title="gecoscc:informes ↵">Usuarios</a>**: permite explorar a nivel de usuario el estado de las tareas.
 
