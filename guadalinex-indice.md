@@ -9,7 +9,7 @@ Manual de Guadalinex
 Requisitos
 ----------
 
-Existen **dos versiones de Guadalinex** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá <a href="#instalacion_de_aplicaciones" class="wikilink1" title="guadalinex:indice ↵">instalar o desinstalar las aplicaciones</a> que desee.
+Existen **dos versiones de Guadalinex** disponibles, una **ligera** o **Lite** para equipos con prestaciones reducidas y una **completa** o **Integral** para equipos más potentes. La diferencia entre ambas es el entorno de escritorio utilizado (LXDE para la versión Lite y Cinnamon para la Integral) y el número de aplicaciones que vienen instaladas de serie. No obstante, con posterioridad podrá <a href="#instalación-de-aplicaciones" class="wikilink1" title="guadalinex:indice ↵">instalar o desinstalar las aplicaciones</a> que desee.
 
 Versión Lite
 Versión Integral
