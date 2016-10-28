@@ -1,7 +1,7 @@
 Grabación en un DVD o memoria USB
 =================================
 
-**Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un <a href="./#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte ↵">DVD</a> o <a href="./#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte ↵">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
+**Antes de probar o instalar el sistema** en su equipo, necesita **grabar** en un <a href="#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte ↵">DVD</a> o <a href="#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte ↵">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial que a continuación se detalla. Escoja una de las opciones siguientes y siga los pasos.
 
 Opción 1: Grabación en un DVD
 -----------------------------
