@@ -99,7 +99,7 @@ agregados al escritorio.</td>
 
 -   <a href="./desktops-cinnamon_gecos_aplicaciones#accesorios" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Accesorios</a>
 
--   <a href="./desktops-cinnamon_gecos_aplicaciones#graficos" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Gráficos</a>
+-   <a href="./desktops-cinnamon_gecos_aplicaciones#gráficos" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Gráficos</a>
 
 -   <a href="./desktops-cinnamon_gecos_aplicaciones#internet" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Internet</a>
 
@@ -107,11 +107,11 @@ agregados al escritorio.</td>
 
 -   <a href="./desktops-cinnamon_gecos_aplicaciones#preferencias" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Preferencias</a>
 
--   <a href="./desktops-cinnamon_gecos_aplicaciones#administracion" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Administración</a>
+-   <a href="./desktops-cinnamon_gecos_aplicaciones#administración" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Administración</a>
 
 -   <a href="./desktops-cinnamon_gecos_aplicaciones#lugares" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Lugares</a>
 
--   <a href="./desktops-cinnamon_gecos_aplicaciones#archivos_recientes" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Archivos recientes</a>
+-   <a href="./desktops-cinnamon_gecos_aplicaciones#archivos-recientes" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Archivos recientes</a>
 
 Navegue por ellos y descubra todas las aplicaciones disponibles. En la parte superior hay una **caja de búsqueda** donde puede teclear el nombre del programa que busque, si no recuerda en qué submenú se encuentra.
 

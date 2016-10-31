@@ -289,7 +289,7 @@ Para simplificar el <a href="./gecos-tec-firstboot" class="wikilink1" title="gec
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/gecos-tec/firstboot-auto.png" class="media" title="gecos-tec:firstboot-auto.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/gecos-tec/firstboot-auto.png" title="Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS." alt="Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS." class="mediaright" width="300" /></a>
 
-Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GECOS. Cuando configure por primera vez un puesto de trabajo, sólo tiene que proporcionar en la pantalla de «<a href="./gecos-tec-firstboot#autoconfiguracion" class="wikilink1" title="gecos-tec:firstboot">Autoconfiguración</a>» la siguiente URL: `http://GECOS-SERVER/auth/config/`. Por seguridad, le pedirá el usuario y contraseña de administrador de GECOS Centro de Control para poder bajarse la autoconfiguración.
+Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GECOS. Cuando configure por primera vez un puesto de trabajo, sólo tiene que proporcionar en la pantalla de «<a href="./gecos-tec-firstboot#autoconfiguración" class="wikilink1" title="gecos-tec:firstboot">Autoconfiguración</a>» la siguiente URL: `http://GECOS-SERVER/auth/config/`. Por seguridad, le pedirá el usuario y contraseña de administrador de GECOS Centro de Control para poder bajarse la autoconfiguración.
 
 Parámetros generales
 --------------------
@@ -677,8 +677,8 @@ A continuación se detallan las políticas y una descripción con las acciones q
 | Política                                                                                                                                      | Descripción                                                                                                                                                                                                               |
 |-----------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **<a href="./gecoscc-politicas-printer_can_view" class="wikilink1" title="gecoscc:politicas:printer_can_view">printer_can_view</a>**          | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de una **<a href="./gecoscc-elementos#impresoras" class="wikilink1" title="gecoscc:elementos">impresora</a>**.                            |
-| **<a href="./gecoscc-politicas-repository_can_view" class="wikilink1" title="gecoscc:politicas:repository_can_view">repository_can_view</a>** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **<a href="./gecoscc-elementos#repositorios_de_software" class="wikilink1" title="gecoscc:elementos">repositorio de software</a>**. |
-| **<a href="./gecoscc-politicas-storage_can_view" class="wikilink1" title="gecoscc:politicas:storage_can_view">storage_can_view</a>**          | Establece para un usuario o grupo la visibilidad de un **<a href="./gecoscc-elementos#almacenamientos_remotos" class="wikilink1" title="gecoscc:elementos">almacenamiento remoto</a>**.                                   |
+| **<a href="./gecoscc-politicas-repository_can_view" class="wikilink1" title="gecoscc:politicas:repository_can_view">repository_can_view</a>** | Establece para un puesto de trabajo, unidad organizativa o grupo la visibilidad de un **<a href="./gecoscc-elementos#repositorios-de-software" class="wikilink1" title="gecoscc:elementos">repositorio de software</a>**. |
+| **<a href="./gecoscc-politicas-storage_can_view" class="wikilink1" title="gecoscc:politicas:storage_can_view">storage_can_view</a>**          | Establece para un usuario o grupo la visibilidad de un **<a href="./gecoscc-elementos#almacenamientos-remotos" class="wikilink1" title="gecoscc:elementos">almacenamiento remoto</a>**.                                   |
 
 ### Otras
 
@@ -1434,7 +1434,7 @@ Visibilidad
 printer\_can\_view
 ------------------
 
-La política **printer\_can\_view** permite establecer la visibilidad de una o varias <a href="./gecoscc-elementos#impresoras" class="wikilink1" title="gecoscc:elementos">impresoras</a> para una serie de elementos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
+La política **printer\_can\_view** permite establecer la visibilidad de una o varias <a href="./gecoscc-elementos#impresoras" class="wikilink1" title="gecoscc:elementos">impresoras</a> para una serie de elementos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
 
 ### Asistente
 
@@ -1459,7 +1459,7 @@ La impresora deja de ser visible para los elementos afectados por la política.
 repository\_can\_view
 ---------------------
 
-La política **repository\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#repositorios_de_software" class="wikilink1" title="gecoscc:elementos">repositorios de software</a> para una serie de elementos. Se mostrará un desplegable con los repositorios que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
+La política **repository\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#repositorios-de-software" class="wikilink1" title="gecoscc:elementos">repositorios de software</a> para una serie de elementos. Se mostrará un desplegable con los repositorios que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
 
 ### Asistente
 
@@ -1484,7 +1484,7 @@ El repositorio de software deja de ser visible para los elementos afectados por 
 storage\_can\_view
 ------------------
 
-La política **storage\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#almacenamientos_remotos" class="wikilink1" title="gecoscc:elementos">almacenamientos remotos</a> para una serie de elementos. Se mostrará un desplegable con los almacenamientos remotos que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
+La política **storage\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#almacenamientos-remotos" class="wikilink1" title="gecoscc:elementos">almacenamientos remotos</a> para una serie de elementos. Se mostrará un desplegable con los almacenamientos remotos que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
 
 ### Asistente
 

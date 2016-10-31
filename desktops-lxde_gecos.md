@@ -85,11 +85,11 @@ en el escritorio.</td>
 
 -   <a href="./desktops-lxde_gecos_aplicaciones#accesorios" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Accesorios</a>
 
--   <a href="./desktops-lxde_gecos_aplicaciones#educacion" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Educación</a>
+-   <a href="./desktops-lxde_gecos_aplicaciones#educación" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Educación</a>
 
--   <a href="./desktops-lxde_gecos_aplicaciones#graficos" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Gráficos</a>
+-   <a href="./desktops-lxde_gecos_aplicaciones#gráficos" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Gráficos</a>
 
--   <a href="./desktops-lxde_gecos_aplicaciones#herramientas_del_sistema" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Herramientas del sistema</a>
+-   <a href="./desktops-lxde_gecos_aplicaciones#herramientas-del-sistema" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Herramientas del sistema</a>
 
 -   <a href="./desktops-lxde_gecos_aplicaciones#internet" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Internet</a>
 

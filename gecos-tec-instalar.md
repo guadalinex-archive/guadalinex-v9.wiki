@@ -13,7 +13,7 @@ Si quiere descargar **actualizaciones** en la instalación necesitará acceso a 
 
 Cuando haya acabado la instalación, se reiniciará el equipo y aparecerá una pantalla de bienvenida solicitando que introduzca su nombre de usuario y contraseña. Si seleccionó «inicio automático» durante la instalación, se mostrará el escritorio directamente.
 
-Para aprender a manejar el escritorio vaya a la sección «<a href="./gecos-indice#manejo_del_escritorio" class="wikilink1" title="gecos:indice">Manejo del escritorio</a>».
+Para aprender a manejar el escritorio vaya a la sección «<a href="./gecos-indice#manejo-del-escritorio" class="wikilink1" title="gecos:indice">Manejo del escritorio</a>».
 
 Versión Lite
 ------------

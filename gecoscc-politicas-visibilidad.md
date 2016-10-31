@@ -4,7 +4,7 @@ Visibilidad
 printer\_can\_view
 ------------------
 
-La política **printer\_can\_view** permite establecer la visibilidad de una o varias <a href="./gecoscc-elementos#impresoras" class="wikilink1" title="gecoscc:elementos">impresoras</a> para una serie de elementos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
+La política **printer\_can\_view** permite establecer la visibilidad de una o varias <a href="./gecoscc-elementos#impresoras" class="wikilink1" title="gecoscc:elementos">impresoras</a> para una serie de elementos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
 
 ### Asistente
 
@@ -29,7 +29,7 @@ La impresora deja de ser visible para los elementos afectados por la política.
 repository\_can\_view
 ---------------------
 
-La política **repository\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#repositorios_de_software" class="wikilink1" title="gecoscc:elementos">repositorios de software</a> para una serie de elementos. Se mostrará un desplegable con los repositorios que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
+La política **repository\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#repositorios-de-software" class="wikilink1" title="gecoscc:elementos">repositorios de software</a> para una serie de elementos. Se mostrará un desplegable con los repositorios que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
 
 ### Asistente
 
@@ -54,7 +54,7 @@ El repositorio de software deja de ser visible para los elementos afectados por 
 storage\_can\_view
 ------------------
 
-La política **storage\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#almacenamientos_remotos" class="wikilink1" title="gecoscc:elementos">almacenamientos remotos</a> para una serie de elementos. Se mostrará un desplegable con los almacenamientos remotos que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
+La política **storage\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#almacenamientos-remotos" class="wikilink1" title="gecoscc:elementos">almacenamientos remotos</a> para una serie de elementos. Se mostrará un desplegable con los almacenamientos remotos que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
 
 ### Asistente
 

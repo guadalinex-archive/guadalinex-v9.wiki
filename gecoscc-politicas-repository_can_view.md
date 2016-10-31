@@ -4,7 +4,7 @@ Políticas
 repository\_can\_view
 ---------------------
 
-La política **repository\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#repositorios_de_software" class="wikilink1" title="gecoscc:elementos">repositorios de software</a> para una serie de elementos. Se mostrará un desplegable con los repositorios que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
+La política **repository\_can\_view** permite establecer la visibilidad de uno o varios <a href="./gecoscc-elementos#repositorios-de-software" class="wikilink1" title="gecoscc:elementos">repositorios de software</a> para una serie de elementos. Se mostrará un desplegable con los repositorios que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
 
 ### Asistente
 

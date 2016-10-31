@@ -101,7 +101,7 @@ agregados al escritorio.</td>
 
 -   <a href="./desktops-cinnamon_gecos_aplicaciones#accesorios" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Accesorios</a>
 
--   <a href="./desktops-cinnamon_gecos_aplicaciones#graficos" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Gráficos</a>
+-   <a href="./desktops-cinnamon_gecos_aplicaciones#gráficos" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Gráficos</a>
 
 -   <a href="./desktops-cinnamon_gecos_aplicaciones#internet" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Internet</a>
 
@@ -109,11 +109,11 @@ agregados al escritorio.</td>
 
 -   <a href="./desktops-cinnamon_gecos_aplicaciones#preferencias" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Preferencias</a>
 
--   <a href="./desktops-cinnamon_gecos_aplicaciones#administracion" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Administración</a>
+-   <a href="./desktops-cinnamon_gecos_aplicaciones#administración" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Administración</a>
 
 -   <a href="./desktops-cinnamon_gecos_aplicaciones#lugares" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Lugares</a>
 
--   <a href="./desktops-cinnamon_gecos_aplicaciones#archivos_recientes" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Archivos recientes</a>
+-   <a href="./desktops-cinnamon_gecos_aplicaciones#archivos-recientes" class="wikilink1" title="desktops:cinnamon_gecos_aplicaciones">Archivos recientes</a>
 
 Navegue por ellos y descubra todas las aplicaciones disponibles. En la parte superior hay una **caja de búsqueda** donde puede teclear el nombre del programa que busque, si no recuerda en qué submenú se encuentra.
 
@@ -245,7 +245,7 @@ Las **aplicaciones y componentes incluidos en Integral** cubren lo más básico:
 
 Desde el menú **accesorios** podrá acceder al navegador de ficheros, la calculadora, un editor básico, la consola de comandos y un grabador de CD/DVD, entre otros: <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/cinnamon-gecos-accesorios.png" class="media" title="desktops:cinnamon-gecos-accesorios.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/cinnamon-gecos-accesorios.png" title="Menú «Accesorios»" alt="Menú «Accesorios»" class="mediaright" width="300" /></a>
 
--   **Archivos:** se trata de un programa para **<a href="./desktops-cinnamon_gecos#navegacion_de_carpetas" class="wikilink1" title="desktops:cinnamon_gecos">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, lista, compacta), hacer operaciones con sus archivos como copiar y pegar, etc.
+-   **Archivos:** se trata de un programa para **<a href="./desktops-cinnamon_gecos#navegación-de-carpetas" class="wikilink1" title="desktops:cinnamon_gecos">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, lista, compacta), hacer operaciones con sus archivos como copiar y pegar, etc.
 
 -   **Capturar pantalla:** para tomar **instantáneas** de la pantalla.
 
@@ -502,11 +502,11 @@ en el escritorio.</td>
 
 -   <a href="./desktops-lxde_gecos_aplicaciones#accesorios" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Accesorios</a>
 
--   <a href="./desktops-lxde_gecos_aplicaciones#educacion" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Educación</a>
+-   <a href="./desktops-lxde_gecos_aplicaciones#educación" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Educación</a>
 
--   <a href="./desktops-lxde_gecos_aplicaciones#graficos" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Gráficos</a>
+-   <a href="./desktops-lxde_gecos_aplicaciones#gráficos" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Gráficos</a>
 
--   <a href="./desktops-lxde_gecos_aplicaciones#herramientas_del_sistema" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Herramientas del sistema</a>
+-   <a href="./desktops-lxde_gecos_aplicaciones#herramientas-del-sistema" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Herramientas del sistema</a>
 
 -   <a href="./desktops-lxde_gecos_aplicaciones#internet" class="wikilink1" title="desktops:lxde_gecos_aplicaciones">Internet</a>
 
@@ -638,7 +638,7 @@ Las **aplicaciones y componentes incluidos en Lite** cubren lo más básico: nav
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/lxde-gecos-accesorios.png" class="media" title="desktops:lxde-gecos-accesorios.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/lxde-gecos-accesorios.png" title="Menú «Accesorios»" alt="Menú «Accesorios»" class="mediaright" width="300" /></a> Desde el menú **accesorios** podrá acceder al navegador de ficheros, un editor básico y la consola de comandos:
 
--   **Gestor de archivos:** se trata de un programa para **<a href="./desktops-lxde_gecos#navegacion_de_carpetas" class="wikilink1" title="desktops:lxde_gecos">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, miniaturas, compacta, detallada), hacer operaciones con sus archivos como copiar y pegar, etc.
+-   **Gestor de archivos:** se trata de un programa para **<a href="./desktops-lxde_gecos#navegación-de-carpetas" class="wikilink1" title="desktops:lxde_gecos">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, miniaturas, compacta, detallada), hacer operaciones con sus archivos como copiar y pegar, etc.
 
 -   **Leafpad:** es un **editor** básico de texto plano.
 

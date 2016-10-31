@@ -4,7 +4,7 @@ Políticas
 printer\_can\_view
 ------------------
 
-La política **printer\_can\_view** permite establecer la visibilidad de una o varias <a href="./gecoscc-elementos#impresoras" class="wikilink1" title="gecoscc:elementos">impresoras</a> para una serie de elementos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
+La política **printer\_can\_view** permite establecer la visibilidad de una o varias <a href="./gecoscc-elementos#impresoras" class="wikilink1" title="gecoscc:elementos">impresoras</a> para una serie de elementos. Se mostrará un desplegable con las impresoras que haya creado y que se puedan <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilizar</a> desde ese lugar del árbol.
 
 ### Asistente
 

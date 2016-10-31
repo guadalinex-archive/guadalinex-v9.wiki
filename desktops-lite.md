@@ -85,11 +85,11 @@ en el escritorio.</td>
 
 -   <a href="./desktops-lxde_aplicaciones#accesorios" class="wikilink1" title="desktops:lxde_aplicaciones">Accesorios</a>
 
--   <a href="./desktops-lxde_aplicaciones#educacion" class="wikilink1" title="desktops:lxde_aplicaciones">Educación</a>
+-   <a href="./desktops-lxde_aplicaciones#educación" class="wikilink1" title="desktops:lxde_aplicaciones">Educación</a>
 
--   <a href="./desktops-lxde_aplicaciones#graficos" class="wikilink1" title="desktops:lxde_aplicaciones">Gráficos</a>
+-   <a href="./desktops-lxde_aplicaciones#gráficos" class="wikilink1" title="desktops:lxde_aplicaciones">Gráficos</a>
 
--   <a href="./desktops-lxde_aplicaciones#herramientas_del_sistema" class="wikilink1" title="desktops:lxde_aplicaciones">Herramientas del sistema</a>
+-   <a href="./desktops-lxde_aplicaciones#herramientas-del-sistema" class="wikilink1" title="desktops:lxde_aplicaciones">Herramientas del sistema</a>
 
 -   <a href="./desktops-lxde_aplicaciones#internet" class="wikilink1" title="desktops:lxde_aplicaciones">Internet</a>
 
@@ -221,7 +221,7 @@ Las **aplicaciones y componentes incluidos en Lite** cubren las necesidades más
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/lxde-accesorios.png" class="media" title="desktops:lxde-accesorios.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/lxde-accesorios.png" title="Menú «Accesorios»" alt="Menú «Accesorios»" class="mediaright" width="300" /></a> Desde el menú **accesorios** podrá acceder al navegador de ficheros, un editor básico y la consola de comandos:
 
--   **Gestor de archivos:** se trata de un programa para **<a href="./desktops-lxde#navegacion_de_carpetas" class="wikilink1" title="desktops:lxde">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, miniaturas, compacta, detallada), hacer operaciones con sus archivos como copiar y pegar, etc.
+-   **Gestor de archivos:** se trata de un programa para **<a href="./desktops-lxde#navegación-de-carpetas" class="wikilink1" title="desktops:lxde">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, miniaturas, compacta, detallada), hacer operaciones con sus archivos como copiar y pegar, etc.
 
 -   **Leafpad:** es un **editor** básico de texto plano.
 

@@ -49,7 +49,7 @@ Nvidia, AMD/ATI, Intel
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/quebrantahuesos.png" class="media" title="quebrantahuesos.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/quebrantahuesos.png" title="Mascota de Guadalinex v9" alt="Mascota de Guadalinex v9" class="medialeft" width="100" /></a> **Guadalinex se encuentra disponible gratuitamente para ser descargado.** En la <a href="http://www.guadalinex.org/mas-programas/descargas/cds-de-instalacion/ultima-version" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/cds-de-instalacion/ultima-version">dirección de descarga</a> encontrará los archivos necesarios para la instalación.
 
-El más importante es el fichero `.iso` que contiene el sistema operativo y las aplicaciones. Se puede <a href="./grabar_en_un_soporte#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte">grabar en un DVD</a> o en una <a href="./grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte">memoria USB</a> y puede instalarlo en tantos ordenadores como desee.
+El más importante es el fichero `.iso` que contiene el sistema operativo y las aplicaciones. Se puede <a href="./grabar_en_un_soporte#opción-1-grabación-en-un-dvd" class="wikilink1" title="grabar_en_un_soporte">grabar en un DVD</a> o en una <a href="./grabar_en_un_soporte#opción-2-grabación-en-una-memoria-usb" class="wikilink1" title="grabar_en_un_soporte">memoria USB</a> y puede instalarlo en tantos ordenadores como desee.
 
 Con la suma de verificación `MD5SUM` podrá comprobar que la descarga ha sido correcta.
 
@@ -66,7 +66,7 @@ En caso de que la suma de verificación no coincida, deberá volver a bajar el f
 Grabación de Guadalinex en un DVD o memoria USB
 -----------------------------------------------
 
-**Antes de <a href="#probar-guadalinex-sin-instalarlo" class="wikilink1" title="guadalinex:indice">probar</a> o <a href="#instalacion-de-guadalinex" class="wikilink1" title="guadalinex:indice ↵">instalar Guadalinex</a>** en su equipo, necesita **grabar** en un <a href="./grabar_en_un_soporte#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte">DVD</a> o <a href="./grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. (<a href="./grabar_en_un_soporte" class="wikilink1" title="grabar_en_un_soporte">Seguir leyendo...</a>)
+**Antes de <a href="#probar-guadalinex-sin-instalarlo" class="wikilink1" title="guadalinex:indice">probar</a> o <a href="#instalacion-de-guadalinex" class="wikilink1" title="guadalinex:indice ↵">instalar Guadalinex</a>** en su equipo, necesita **grabar** en un <a href="./grabar_en_un_soporte#opción-1-grabación-en-un-dvd" class="wikilink1" title="grabar_en_un_soporte">DVD</a> o <a href="./grabar_en_un_soporte#opción-2-grabación-en-una-memoria-usb" class="wikilink1" title="grabar_en_un_soporte">memoria USB</a> el fichero `.iso` que ha descargado. No sirve arrastrar directamente el fichero al dispositivo, debe grabarlo de un modo especial. (<a href="./grabar_en_un_soporte" class="wikilink1" title="grabar_en_un_soporte">Seguir leyendo...</a>)
 
 Probar Guadalinex sin instalarlo
 --------------------------------
@@ -115,14 +115,14 @@ Solución de problemas
 
 Durante el uso del sistema se le puede presentar algún problema. A continuación se describen posibles **soluciones a los problemas** más frecuentes:
 
--   **<a href="./solucion_de_problemas#problemas_de_pantalla" class="wikilink1" title="solucion_de_problemas">Problemas de pantalla</a>**
+-   **<a href="./solucion_de_problemas#problemas-de-pantalla" class="wikilink1" title="solucion_de_problemas">Problemas de pantalla</a>**
 
--   **<a href="./solucion_de_problemas#problemas_de_red" class="wikilink1" title="solucion_de_problemas">Problemas de red</a>**
+-   **<a href="./solucion_de_problemas#problemas-de-red" class="wikilink1" title="solucion_de_problemas">Problemas de red</a>**
 
--   **<a href="./solucion_de_problemas#problemas_de_rendimiento" class="wikilink1" title="solucion_de_problemas">Problemas de rendimiento</a>**
+-   **<a href="./solucion_de_problemas#problemas-de-rendimiento" class="wikilink1" title="solucion_de_problemas">Problemas de rendimiento</a>**
 
--   **<a href="./solucion_de_problemas#problemas_de_sonido" class="wikilink1" title="solucion_de_problemas">Problemas de sonido</a>**
+-   **<a href="./solucion_de_problemas#problemas-de-sonido" class="wikilink1" title="solucion_de_problemas">Problemas de sonido</a>**
 
-También le proporcionamos unas nociones de <a href="./solucion_de_problemas#comandos_para_diagnostico" class="wikilink1" title="solucion_de_problemas">comandos útiles para diagnóstico</a>. Para problemas no incluidos en este manual puede consultar la ayuda de cada aplicación (disponible generalmente en el **menú Ayuda** o pulsando la tecla **F1**). También puede preguntar en los <a href="http://www.guadalinex.org/participa/foros" class="urlextern" title="http://www.guadalinex.org/participa/foros">foros</a>.
+También le proporcionamos unas nociones de <a href="./solucion_de_problemas#comandos-para-diagnóstico" class="wikilink1" title="solucion_de_problemas">comandos útiles para diagnóstico</a>. Para problemas no incluidos en este manual puede consultar la ayuda de cada aplicación (disponible generalmente en el **menú Ayuda** o pulsando la tecla **F1**). También puede preguntar en los <a href="http://www.guadalinex.org/participa/foros" class="urlextern" title="http://www.guadalinex.org/participa/foros">foros</a>.
 
 

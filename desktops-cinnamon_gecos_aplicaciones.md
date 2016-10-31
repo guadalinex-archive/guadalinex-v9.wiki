@@ -10,7 +10,7 @@ Las **aplicaciones y componentes incluidos en Integral** cubren lo más básico:
 
 Desde el menú **accesorios** podrá acceder al navegador de ficheros, la calculadora, un editor básico, la consola de comandos y un grabador de CD/DVD, entre otros: <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/cinnamon-gecos-accesorios.png" class="media" title="desktops:cinnamon-gecos-accesorios.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/cinnamon-gecos-accesorios.png" title="Menú «Accesorios»" alt="Menú «Accesorios»" class="mediaright" width="300" /></a>
 
--   **Archivos:** se trata de un programa para **<a href="./desktops-cinnamon_gecos#navegacion_de_carpetas" class="wikilink1" title="desktops:cinnamon_gecos">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, lista, compacta), hacer operaciones con sus archivos como copiar y pegar, etc.
+-   **Archivos:** se trata de un programa para **<a href="./desktops-cinnamon_gecos#navegación-de-carpetas" class="wikilink1" title="desktops:cinnamon_gecos">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, lista, compacta), hacer operaciones con sus archivos como copiar y pegar, etc.
 
 -   **Capturar pantalla:** para tomar **instantáneas** de la pantalla.
 

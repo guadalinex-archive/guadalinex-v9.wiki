@@ -49,7 +49,7 @@ How to get Guadalinex?
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/quebrantahuesos.png" class="media" title="quebrantahuesos.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/quebrantahuesos.png" title="Guadalinex v9 mascot" alt="Guadalinex v9 mascot" class="medialeft" width="100" /></a> **Guadalinex can be downloaded freely.** In the <a href="http://www.guadalinex.org/mas-programas/descargas/cds-de-instalacion/ultima-version" class="urlextern" title="http://www.guadalinex.org/mas-programas/descargas/cds-de-instalacion/ultima-version">download site</a> you will find all the required files to install it.
 
-The `.iso` file is the most important, it includes the operating system and applications. You can <a href="./grabar_en_un_soporte#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte">burn a DVD</a> or <a href="./grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte">create a USB flash drive</a> and install it into as many computers as you want.
+The `.iso` file is the most important, it includes the operating system and applications. You can <a href="./grabar_en_un_soporte#opción-1-grabación-en-un-dvd" class="wikilink1" title="grabar_en_un_soporte">burn a DVD</a> or <a href="./grabar_en_un_soporte#opción-2-grabación-en-una-memoria-usb" class="wikilink1" title="grabar_en_un_soporte">create a USB flash drive</a> and install it into as many computers as you want.
 
 The `MD5SUM` file allows to check the file integrity.
 
@@ -66,7 +66,7 @@ If the checksum is incorrect, you will need to download the `.iso` file again. P
 Burning Guadalinex in DVD or USB drive
 --------------------------------------
 
-**Before <a href="#testing-guadalinex-without-installation" class="wikilink1" title="guadalinex:indice_en ↵">testing</a> or <a href="#installing-guadalinex" class="wikilink1" title="guadalinex:indice_en ↵">installing Guadalinex</a>** in your computer, you need to **burn** the downloaded `.iso` file in a <a href="./grabar_en_un_soporte#opcion_1grabacion_en_un_dvd" class="wikilink1" title="grabar_en_un_soporte">DVD</a> or a <a href="./grabar_en_un_soporte#opcion_2grabacion_en_una_memoria_usb" class="wikilink1" title="grabar_en_un_soporte">USB drive</a>. Drag and drop is not enough, you have to burn it in a special way. (<a href="./grabar_en_un_soporte" class="wikilink1" title="grabar_en_un_soporte">Continue reading...</a>)
+**Before <a href="#testing-guadalinex-without-installation" class="wikilink1" title="guadalinex:indice_en ↵">testing</a> or <a href="#installing-guadalinex" class="wikilink1" title="guadalinex:indice_en ↵">installing Guadalinex</a>** in your computer, you need to **burn** the downloaded `.iso` file in a <a href="./grabar_en_un_soporte#opción-1-grabación-en-un-dvd" class="wikilink1" title="grabar_en_un_soporte">DVD</a> or a <a href="./grabar_en_un_soporte#opción-2-grabación-en-una-memoria-usb" class="wikilink1" title="grabar_en_un_soporte">USB drive</a>. Drag and drop is not enough, you have to burn it in a special way. (<a href="./grabar_en_un_soporte" class="wikilink1" title="grabar_en_un_soporte">Continue reading...</a>)
 
 Testing Guadalinex without installation
 ---------------------------------------
@@ -115,14 +115,14 @@ Problem solving
 
 Some issues may appear while using the operating system. Solutions to these frequent problems are described below:
 
--   **<a href="./solucion_de_problemas#problemas_de_pantalla" class="wikilink1" title="solucion_de_problemas">Screen issues</a>**
+-   **<a href="./solucion_de_problemas#problemas-de-pantalla" class="wikilink1" title="solucion_de_problemas">Screen issues</a>**
 
--   **<a href="./solucion_de_problemas#problemas_de_red" class="wikilink1" title="solucion_de_problemas">Network issues</a>**
+-   **<a href="./solucion_de_problemas#problemas-de-red" class="wikilink1" title="solucion_de_problemas">Network issues</a>**
 
--   **<a href="./solucion_de_problemas#problemas_de_rendimiento" class="wikilink1" title="solucion_de_problemas">Performance issues</a>**
+-   **<a href="./solucion_de_problemas#problemas-de-rendimiento" class="wikilink1" title="solucion_de_problemas">Performance issues</a>**
 
--   **<a href="./solucion_de_problemas#problemas_de_sonido" class="wikilink1" title="solucion_de_problemas">Sound issues</a>**
+-   **<a href="./solucion_de_problemas#problemas-de-sonido" class="wikilink1" title="solucion_de_problemas">Sound issues</a>**
 
-A list of <a href="./solucion_de_problemas#comandos_para_diagnostico" class="wikilink1" title="solucion_de_problemas">useful commands</a> that may help you in troubleshooting is provided. For issues not described in this manual, you can read the inline help for every application (in the Help menu or F1 key). Also, you can ask in the <a href="http://www.guadalinex.org/participa/foros" class="urlextern" title="http://www.guadalinex.org/participa/foros">forums</a>.
+A list of <a href="./solucion_de_problemas#comandos-para-diagnóstico" class="wikilink1" title="solucion_de_problemas">useful commands</a> that may help you in troubleshooting is provided. For issues not described in this manual, you can read the inline help for every application (in the Help menu or F1 key). Also, you can ask in the <a href="http://www.guadalinex.org/participa/foros" class="urlextern" title="http://www.guadalinex.org/participa/foros">forums</a>.
 
 

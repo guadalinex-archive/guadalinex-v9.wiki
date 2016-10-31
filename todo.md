@@ -175,7 +175,7 @@ GECOS Centro de Control
 
 -   **(hecho)** <a href="./gecoscc-politicas-software_sources" class="wikilink1" title="gecoscc:politicas:software_sources">software_sources</a> permite eliminar repos que ya estén? no. cuáles vienen de serie? v2.guadalinex
 
--   **(hecho)** visibilidad de repos/impresoras en el árbol (ver <a href="./gecoscc-elementos#visibilidad_de_los_elementos" class="wikilink1" title="gecoscc:elementos">visibilidad_de_los_elementos</a>))
+-   **(hecho)** visibilidad de repos/impresoras en el árbol (ver <a href="./gecoscc-elementos#visibilidad-de-los-elementos" class="wikilink1" title="gecoscc:elementos">visibilidad_de_los_elementos</a>))
 
 -   qué políticas bloquean los cambios? fondo, proxy? (sino el usuario podría modificar el comportamiento dentro de los 30 minutos)
 

@@ -101,25 +101,25 @@ agregados al escritorio.</td>
 
 -   <a href="./desktops-cinnamon_aplicaciones#juegos" class="wikilink1" title="desktops:cinnamon_aplicaciones">Juegos</a>
 
--   <a href="./desktops-cinnamon_aplicaciones#graficos" class="wikilink1" title="desktops:cinnamon_aplicaciones">Gráficos</a>
+-   <a href="./desktops-cinnamon_aplicaciones#gráficos" class="wikilink1" title="desktops:cinnamon_aplicaciones">Gráficos</a>
 
 -   <a href="./desktops-cinnamon_aplicaciones#internet" class="wikilink1" title="desktops:cinnamon_aplicaciones">Internet</a>
 
 -   <a href="./desktops-cinnamon_aplicaciones#oficina" class="wikilink1" title="desktops:cinnamon_aplicaciones">Oficina</a>
 
--   <a href="./desktops-cinnamon_aplicaciones#sonido_y_video" class="wikilink1" title="desktops:cinnamon_aplicaciones">Sonido y vídeo</a>
+-   <a href="./desktops-cinnamon_aplicaciones#sonido-y-vídeo" class="wikilink1" title="desktops:cinnamon_aplicaciones">Sonido y vídeo</a>
 
--   <a href="./desktops-cinnamon_aplicaciones#acceso_universal" class="wikilink1" title="desktops:cinnamon_aplicaciones">Acceso universal</a>
+-   <a href="./desktops-cinnamon_aplicaciones#acceso-universal" class="wikilink1" title="desktops:cinnamon_aplicaciones">Acceso universal</a>
 
 -   <a href="./desktops-cinnamon_aplicaciones#wine" class="wikilink1" title="desktops:cinnamon_aplicaciones">Wine</a>
 
 -   <a href="./desktops-cinnamon_aplicaciones#preferencias" class="wikilink1" title="desktops:cinnamon_aplicaciones">Preferencias</a>
 
--   <a href="./desktops-cinnamon_aplicaciones#administracion" class="wikilink1" title="desktops:cinnamon_aplicaciones">Administración</a>
+-   <a href="./desktops-cinnamon_aplicaciones#administración" class="wikilink1" title="desktops:cinnamon_aplicaciones">Administración</a>
 
 -   <a href="./desktops-cinnamon_aplicaciones#lugares" class="wikilink1" title="desktops:cinnamon_aplicaciones">Lugares</a>
 
--   <a href="./desktops-cinnamon_aplicaciones#archivos_recientes" class="wikilink1" title="desktops:cinnamon_aplicaciones">Archivos recientes</a>
+-   <a href="./desktops-cinnamon_aplicaciones#archivos-recientes" class="wikilink1" title="desktops:cinnamon_aplicaciones">Archivos recientes</a>
 
 Navegue por ellos y descubra todas las aplicaciones disponibles. En la parte superior hay una **caja de búsqueda** donde puede teclear el nombre del programa que busque, si no recuerda en qué submenú se encuentra.
 
@@ -251,7 +251,7 @@ Las **aplicaciones y componentes incluidos en Integral** cubren un amplio espect
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/cinnamon-accesorios.png" class="media" title="desktops:cinnamon-accesorios.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/desktops/cinnamon-accesorios.png" title="Menú «Accesorios»" alt="Menú «Accesorios»" class="mediaright" width="300" /></a> Desde el menú **accesorios** podrá acceder al navegador de ficheros, la calculadora, un editor básico, la consola de comandos y un grabador de CD/DVD, entre otros:
 
--   **Archivos:** se trata de un programa para **<a href="./desktops-cinnamon#navegacion_de_carpetas" class="wikilink1" title="desktops:cinnamon">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, lista, compacta), hacer operaciones con sus archivos como copiar y pegar, etc.
+-   **Archivos:** se trata de un programa para **<a href="./desktops-cinnamon#navegación-de-carpetas" class="wikilink1" title="desktops:cinnamon">navegar por sus carpetas</a>**, discos duros y cualquier dispositivo de almacenamiento. Puede mostrar los contenidos con distintas vistas (iconos, lista, compacta), hacer operaciones con sus archivos como copiar y pegar, etc.
 
 -   **Ayuda:** la ayuda del sistema.
 

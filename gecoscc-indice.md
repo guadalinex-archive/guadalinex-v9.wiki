@@ -61,19 +61,19 @@ Para simplificar el <a href="./gecos-tec-firstboot" class="wikilink1" title="gec
 
 Los **elementos** disponibles en GECOS Centro de Control se clasifican en los siguientes tipos:
 
--   **<a href="./gecoscc-elementos#puestos_de_trabajo" class="wikilink1" title="gecoscc:elementos">Puestos de trabajo</a>**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
+-   **<a href="./gecoscc-elementos#puestos-de-trabajo" class="wikilink1" title="gecoscc:elementos">Puestos de trabajo</a>**: las máquinas donde se identifican y trabajan los usuarios. Estos elementos son creados automáticamente cuando un puesto de trabajo se vincula con GECOS Centro de Control.
 
 -   **<a href="./gecoscc-elementos#usuarios" class="wikilink1" title="gecoscc:elementos">Usuarios</a>**: las personas que pueden identificarse y trabajar en los puestos de trabajo.
 
--   **<a href="./gecoscc-elementos#unidades_organizativas" class="wikilink1" title="gecoscc:elementos">Unidades organizativas</a>**: estructura que contiene a los demás elementos.
+-   **<a href="./gecoscc-elementos#unidades-organizativas" class="wikilink1" title="gecoscc:elementos">Unidades organizativas</a>**: estructura que contiene a los demás elementos.
 
 -   **<a href="./gecoscc-elementos#grupos" class="wikilink1" title="gecoscc:elementos">Grupos</a>**: estructura para organizar elementos que compartan alguna característica.
 
 -   **<a href="./gecoscc-elementos#impresoras" class="wikilink1" title="gecoscc:elementos">Impresoras</a>**: dispositivos de impresión.
 
--   **<a href="./gecoscc-elementos#almacenamientos_remotos" class="wikilink1" title="gecoscc:elementos">Almacenamientos remotos</a>**: sistemas de almacenamiento en red.
+-   **<a href="./gecoscc-elementos#almacenamientos-remotos" class="wikilink1" title="gecoscc:elementos">Almacenamientos remotos</a>**: sistemas de almacenamiento en red.
 
--   **<a href="./gecoscc-elementos#repositorios_de_software" class="wikilink1" title="gecoscc:elementos">Repositorios de software</a>**: catálogos de aplicaciones para su uso por los puestos de trabajo.
+-   **<a href="./gecoscc-elementos#repositorios-de-software" class="wikilink1" title="gecoscc:elementos">Repositorios de software</a>**: catálogos de aplicaciones para su uso por los puestos de trabajo.
 
 Puede organizarlos a su vez en unidades organizativas y grupos conformando un árbol. Podrá aplicar políticas sobre ellos individualmente o sobre conjuntos de ellos. (<a href="./gecoscc-elementos" class="wikilink1" title="gecoscc:elementos">Seguir leyendo...</a>)
 
@@ -81,15 +81,15 @@ Puede organizarlos a su vez en unidades organizativas y grupos conformando un á
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/gecoscc/politicas/gecoscc-filebrowser.png" class="media" title="gecoscc:politicas:gecoscc-filebrowser.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/gecoscc/politicas/gecoscc-filebrowser.png" title="Ejemplo de política" alt="Ejemplo de política" class="mediaright" width="300" /></a> Las **políticas** son instrucciones y parámetros que se aplican a un puesto de trabajo (u otros elementos o grupos de ellos) para hacer que se comporten de una manera determinada. Están clasificadas en:
 
--   **<a href="./gecoscc-politicas#control_de_puestos" class="wikilink1" title="gecoscc:politicas">Control de puestos</a>**: fondos de escritorio, operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
+-   **<a href="./gecoscc-politicas#control-de-puestos" class="wikilink1" title="gecoscc:politicas">Control de puestos</a>**: fondos de escritorio, operaciones con ficheros, usuarios y grupos, lanzamiento de scripts, sincronización de fecha y hora, etc.
 
--   **<a href="./gecoscc-politicas#control_de_usuarios" class="wikilink1" title="gecoscc:politicas">Control de usuarios</a>**: modificación de menú, lanzadores, panel, navegador web y más.
+-   **<a href="./gecoscc-politicas#control-de-usuarios" class="wikilink1" title="gecoscc:politicas">Control de usuarios</a>**: modificación de menú, lanzadores, panel, navegador web y más.
 
--   **<a href="./gecoscc-politicas#control_de_software" class="wikilink1" title="gecoscc:politicas">Control de software</a>**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
+-   **<a href="./gecoscc-politicas#control-de-software" class="wikilink1" title="gecoscc:politicas">Control de software</a>**: actualizaciones automáticas, instalación y desinstalación de aplicaciones, configuraciones especiales y fuentes de software.
 
--   **<a href="./gecoscc-politicas#control_de_redes" class="wikilink1" title="gecoscc:politicas">Control de redes</a>**: configuración de conexiones.
+-   **<a href="./gecoscc-politicas#control-de-redes" class="wikilink1" title="gecoscc:politicas">Control de redes</a>**: configuración de conexiones.
 
--   **<a href="./gecoscc-politicas#control_de_impresoras" class="wikilink1" title="gecoscc:politicas">Control de impresoras</a>**: configuración de impresión.
+-   **<a href="./gecoscc-politicas#control-de-impresoras" class="wikilink1" title="gecoscc:politicas">Control de impresoras</a>**: configuración de impresión.
 
 -   **<a href="./gecoscc-politicas#visibilidad" class="wikilink1" title="gecoscc:politicas">Visibilidad</a>**: control de la visibilidad de impresoras, repositorios, almacenamientos externos por otros elementos.
 
@@ -109,9 +109,9 @@ Dispone de dos botones, uno para actualizar el progreso y otro para ampliar la z
 
 GECOS Centro de Control genera distintos **informes** que le ayudarán a descubrir de un vistazo el estado de la red de su organización y las políticas. Estos informes se dividen en:
 
--   **<a href="./gecoscc-informes#tareas_fallidas" class="wikilink1" title="gecoscc:informes">Tareas fallidas</a>**: enumeración y detalles de los fallos que hayan sucedido durante el intento de aplicar las políticas.
+-   **<a href="./gecoscc-informes#tareas-fallidas" class="wikilink1" title="gecoscc:informes">Tareas fallidas</a>**: enumeración y detalles de los fallos que hayan sucedido durante el intento de aplicar las políticas.
 
--   **<a href="./gecoscc-informes#tareas_pendientes" class="wikilink1" title="gecoscc:informes">Tareas pendientes</a>**: aquellas acciones que están a la espera de poder ser realizadas.
+-   **<a href="./gecoscc-informes#tareas-pendientes" class="wikilink1" title="gecoscc:informes">Tareas pendientes</a>**: aquellas acciones que están a la espera de poder ser realizadas.
 
 -   **<a href="./gecoscc-informes#usuarios" class="wikilink1" title="gecoscc:informes">Usuarios</a>**: explore a nivel de usuario el estado de las tareas.
 

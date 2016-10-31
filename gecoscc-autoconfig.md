@@ -5,7 +5,7 @@ Para simplificar el <a href="./gecos-tec-firstboot" class="wikilink1" title="gec
 
 <a href="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/gecos-tec/firstboot-auto.png" class="media" title="gecos-tec:firstboot-auto.png"><img src="https://github.com/guadalinex-archive/guadalinex-v9/wiki/media/gecos-tec/firstboot-auto.png" title="Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS." alt="Pantalla de descarga de la autoconfiguración, en el Asistente de Configuración de GECOS." class="mediaright" width="300" /></a>
 
-Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GECOS. Cuando configure por primera vez un puesto de trabajo, sólo tiene que proporcionar en la pantalla de «<a href="./gecos-tec-firstboot#autoconfiguracion" class="wikilink1" title="gecos-tec:firstboot">Autoconfiguración</a>» la siguiente URL: `http://GECOS-SERVER/auth/config/`. Por seguridad, le pedirá el usuario y contraseña de administrador de GECOS Centro de Control para poder bajarse la autoconfiguración.
+Basta rellenar esta pantalla una sola vez y guardar los datos en el servidor GECOS. Cuando configure por primera vez un puesto de trabajo, sólo tiene que proporcionar en la pantalla de «<a href="./gecos-tec-firstboot#autoconfiguración" class="wikilink1" title="gecos-tec:firstboot">Autoconfiguración</a>» la siguiente URL: `http://GECOS-SERVER/auth/config/`. Por seguridad, le pedirá el usuario y contraseña de administrador de GECOS Centro de Control para poder bajarse la autoconfiguración.
 
 Parámetros generales
 --------------------
