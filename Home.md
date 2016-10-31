@@ -29,4 +29,4 @@ Descargas
 Manual 
 ===
  
-[Guía de usuario] (http://forja.guadalinex.org/webs/guadalinexv9/manual/doku.php)
+[Guía de usuario] (./start)
